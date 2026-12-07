@@ -1,0 +1,17 @@
+[b]1.0[/b] (Core Keeper 1.3.1) - first public release
+
+[b]New:[/b]
+[list]
+[*]Thin health bars over creatures, other players and ore boulders. Creatures show a pale segment with the last hit and a gray bar while immune.
+[*]Ore boulders: a health bar plus a thin blue bar with the progress to the next ore drop, drawn in front of the drill dust.
+[*]Crystal snails: a thin yellow bar for the shell. Your own mana bar while you hold something that uses mana.
+[*]Co-op: bars over your friends, green above 70%, yellow from 40% to 70%, red below 40%. No bars for players of the other team in PvP.
+[*]Settings menu in the game: Options > Interface > Health Keeper, plus one file per setting in [i]mods/HealthKeeper/[/i].
+[/list]
+
+[b]Changed:[/b]
+[list]
+[*]The [i]debugLogging[/i] option is off by default.
+[/list]
+
+[b]Unchanged:[/b] first release, so there is nothing to compare with. Boss health bars are still the game's own.
