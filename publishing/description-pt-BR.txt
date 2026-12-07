@@ -15,15 +15,21 @@ Barras de vida finas e simples em cima das criaturas, dos outros jogadores e dos
 Só quem quer ver as barras. O mod roda no jogo de cada jogador: quem hospeda e os outros jogadores não precisam ter.
 
 [h2]Configuração[/h2]
-O jeito mais fácil é pelo jogo, em [i]Opções > Interface > Health Keeper[/i]. Se preferir, cada opção também é um arquivo na pasta [i]mods/HealthKeeper/[/i], dentro da pasta de saves do Core Keeper ([i]cfg-<opção>.json[/i]; altere o campo [i]"value"[/i]). O jogo relê os arquivos a cada poucos segundos. Algumas opções:
+O jeito mais fácil é pelo jogo, em [i]Opções > Interface > Health Keeper[/i]. Se preferir, cada opção também é um arquivo na pasta [i]mods/HealthKeeper/[/i], dentro da pasta de saves do Core Keeper ([i]cfg-<opção>.json[/i]; altere o campo [i]"value"[/i]). O jogo relê os arquivos a cada poucos segundos.
+
+Abaixo, cada opção aparece com o nome que ela tem no menu do jogo e, entre parênteses, o nome no arquivo:
 [list]
-[*][i]creatures[/i], [i]otherPlayers[/i], [i]oreBoulders[/i], [i]oreBoulderLootProgress[/i], [i]shields[/i], [i]ownMana[/i] (padrão true), [i]ownHealth[/i] (padrão false): quais barras mostrar.
-[*][i]showAtFullHealth[/i] (padrão false): mostra as barras também com a vida cheia.
+[*][b]Criaturas[/b] ([i]creatures[/i], padrão ligado), [b]Outros jogadores[/b] ([i]otherPlayers[/i]), [b]Vida do minério[/b] ([i]oreBoulders[/i]), [b]Progresso do minério[/b] ([i]oreBoulderLootProgress[/i]), [b]Casca do caramujo[/b] ([i]shields[/i]), [b]Sua mana[/b] ([i]ownMana[/i], padrão ligado), [b]Sua vida[/b] ([i]ownHealth[/i], padrão desligado): quais barras mostrar.
+[*][b]Mostrar com vida cheia[/b] ([i]showAtFullHealth[/i], padrão desligado): mostra as barras também com a vida cheia.
+[*][b]Desenhar sobre paredes[/b] ([i]displayOverObjects[/i], padrão ligado): desenha as barras na frente de paredes e objetos.
+[*][b]Altura extra[/b] ([i]extraHeight[/i]): a que altura a barra fica acima da criatura, em blocos.
+[/list]
+Só nos arquivos:
+[list]
 [*][i]hideAfterSeconds[/i] (padrão 0): esconde a barra depois desses segundos sem mudança; com 0, ela fica enquanto a criatura estiver ferida.
-[*][i]displayOverObjects[/i] (padrão true): desenha as barras na frente de paredes e objetos.
-[*][i]width[/i], [i]height[/i], [i]extraHeight[/i]: largura, espessura e altura da barra, em blocos.
+[*][i]width[/i], [i]height[/i]: largura e espessura da barra, em blocos.
 [*][i]healthColor[/i], [i]damageColor[/i], [i]playerColor[/i], [i]manaColor[/i] e outras cores, em hexadecimal ([i]#RRGGBB[/i]).
-[*][i]debugLogging[/i] (padrão false): grava detalhes no Player.log, para investigar problemas.
+[*][i]debugLogging[/i] (padrão desligado): grava detalhes no Player.log, para investigar problemas.
 [/list]
 
 [h2]Como foi feito[/h2]

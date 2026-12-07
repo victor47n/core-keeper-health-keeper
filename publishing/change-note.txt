@@ -14,4 +14,6 @@
 [*]The [i]debugLogging[/i] option is off by default.
 [/list]
 
+[b]Workshop page:[/b] the options are now listed with the names shown in the game menu (English and Portuguese), with the file setting in parentheses.
+
 [b]Unchanged:[/b] first release, so there is nothing to compare with. Boss health bars are still the game's own.
