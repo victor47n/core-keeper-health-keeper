@@ -1,0 +1,22 @@
+{
+    "guid": "2bf29168c0fe43f1a8f455ffec0ddae1",
+    "name": "HealthKeeper",
+    "version": "0.12",
+    "displayName": "Health Keeper",
+    "skipSafetyChecks": false,
+    "disableScripts": false,
+    "accessesExtraAssemblies": true,
+    "disableHarmonyPatching": true,
+    "requiredOn": 0,
+    "files": [
+        {
+            "path": "Scripts/ModOptionsMenu.cs",
+            "guid": "8bfbe785fa6f4c7b90b65b1f3014d421"
+        },
+        {
+            "path": "Scripts/HealthKeeperMod.cs",
+            "guid": "975142abb6ec47d591e3c0fc9095805e"
+        }
+    ],
+    "dependencies": []
+}

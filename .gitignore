@@ -1,0 +1,13 @@
+# Build output
+dist/
+tools/bin/
+tools/obj/
+
+# Local test recordings and image sources
+testes/
+publishing/cover-source.jpg
+
+# Steam uploader files (download them from the official SDK, do not commit)
+PugModUploader.exe
+steam_api64.dll
+steam_appid.txt
