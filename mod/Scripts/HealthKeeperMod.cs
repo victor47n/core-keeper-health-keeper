@@ -34,7 +34,7 @@ public class HealthKeeperMod : IMod
 {
     // Also the config folder name: <game config>/mods/HealthKeeper/.
     public const string MOD_NAME = "HealthKeeper";
-    public const string MOD_VERSION = "0.12";
+    public const string MOD_VERSION = "1.0";
 
     private World _registeredClientWorld;
 
@@ -177,8 +177,8 @@ public class HealthKeeperSettings
     public bool ownHealth = false;
     public bool ownMana = true;
     public string manaColor = "#3A7BE6";
-    // Writes a status line to Player.log every few seconds (test builds: on by default).
-    public bool debugLogging = true;
+    // Writes a status line to Player.log every few seconds, to investigate problems.
+    public bool debugLogging = false;
 }
 
 public static class HealthKeeperConfig
@@ -210,7 +210,7 @@ public static class HealthKeeperConfig
     public static Color DamageColor { get; private set; } = new Color(0.95f, 0.9f, 0.79f, 1f);
     public static Color ImmuneColor { get; private set; } = new Color(0.55f, 0.55f, 0.55f, 1f);
     public static Color BackgroundColor { get; private set; } = new Color(0.1f, 0.08f, 0.08f, 0.8f);
-    public static bool DebugLogging { get; private set; } = true;
+    public static bool DebugLogging { get; private set; }
     public static bool PlayerShowAtFullHealth { get; private set; }
     public static Color PlayerColor { get; private set; } = new Color(0.36f, 0.76f, 0.29f, 1f);
     public static Color PlayerMidColor { get; private set; } = new Color(0.91f, 0.76f, 0.23f, 1f);

@@ -1,6 +1,10 @@
 # Changelog
 
-Prototype versions, not published yet. Tested on Core Keeper 1.3.1.
+## 1.0 - 2026-12-07 (Core Keeper 1.3.1)
+- First public version, from the 0.12 prototype.
+- `debugLogging` is off by default.
+
+The versions below were prototypes, never published.
 
 ## 0.12
 - The in-game menu now uses the shared options menu (`shared/ModOptionsMenu.cs`), the same as the other mods.

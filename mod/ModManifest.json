@@ -1,7 +1,7 @@
 {
     "guid": "2bf29168c0fe43f1a8f455ffec0ddae1",
     "name": "HealthKeeper",
-    "version": "0.12",
+    "version": "1.0",
     "displayName": "Health Keeper",
     "skipSafetyChecks": false,
     "disableScripts": false,

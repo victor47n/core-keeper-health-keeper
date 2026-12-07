@@ -1,0 +1,38 @@
+Barras de vida finas e simples em cima das criaturas, dos outros jogadores e dos blocos de minério. Veja na hora quanta vida falta, quanto tirou o último golpe e quanto falta para o bloco soltar o próximo minério.
+
+[h2]O que o mod faz[/h2]
+[list]
+[*][b]Criaturas:[/b] aparece uma barra em cima de inimigos, bichinhos, comerciantes e animais da fazenda quando eles levam dano. Um pedaço claro mostra quanto o último golpe tirou e depois vai diminuindo. A barra fica cinza enquanto a criatura não pode levar dano.
+[*][b]Outros jogadores:[/b] no co-op, aparece uma barra em cima dos seus amigos quando eles levam dano: verde acima de 70%, amarela de 40% a 70%, vermelha abaixo de 40%. No PvP, jogadores do outro time não mostram barra.
+[*][b]Blocos de minério:[/b] mostra a vida enquanto você minera e uma barra azul fina que enche até cair o próximo minério. A barra fica na frente da poeira das brocas, então dá para acompanhar as brocas trabalhando.
+[*][b]Caramujos de cristal:[/b] uma barra amarela fina para a casca, que precisa quebrar primeiro.
+[*][b]Sua mana:[/b] uma barra azul fina em cima do seu personagem enquanto você segura algo que gasta mana. A barra da sua própria vida é opcional (vem desligada, porque o jogo já mostra).
+[*]As barras somem quando a criatura está num arbusto ou dentro da parede, e quando a interface do jogo está escondida. Os chefes continuam com a barra grande do próprio jogo.
+[*]Para configurar dentro do jogo: [i]Opções > Interface > Health Keeper[/i].
+[/list]
+
+[h2]Quem precisa instalar[/h2]
+Só quem quer ver as barras. O mod roda no jogo de cada jogador: quem hospeda e os outros jogadores não precisam ter.
+
+[h2]Configuração[/h2]
+O jeito mais fácil é pelo jogo, em [i]Opções > Interface > Health Keeper[/i]. Se preferir, cada opção também é um arquivo na pasta [i]mods/HealthKeeper/[/i], dentro da pasta de saves do Core Keeper ([i]cfg-<opção>.json[/i]; altere o campo [i]"value"[/i]). O jogo relê os arquivos a cada poucos segundos. Algumas opções:
+[list]
+[*][i]creatures[/i], [i]otherPlayers[/i], [i]oreBoulders[/i], [i]oreBoulderLootProgress[/i], [i]shields[/i], [i]ownMana[/i] (padrão true), [i]ownHealth[/i] (padrão false): quais barras mostrar.
+[*][i]showAtFullHealth[/i] (padrão false): mostra as barras também com a vida cheia.
+[*][i]hideAfterSeconds[/i] (padrão 0): esconde a barra depois desses segundos sem mudança; com 0, ela fica enquanto a criatura estiver ferida.
+[*][i]displayOverObjects[/i] (padrão true): desenha as barras na frente de paredes e objetos.
+[*][i]width[/i], [i]height[/i], [i]extraHeight[/i]: largura, espessura e altura da barra, em blocos.
+[*][i]healthColor[/i], [i]damageColor[/i], [i]playerColor[/i], [i]manaColor[/i] e outras cores, em hexadecimal ([i]#RRGGBB[/i]).
+[*][i]debugLogging[/i] (padrão false): grava detalhes no Player.log, para investigar problemas.
+[/list]
+
+[h2]Como foi feito[/h2]
+O mod é só código (scripts): não usa Harmony nem AssetBundle. O jogo compila o mod quando carrega. Código-fonte (licença MIT): https://github.com/victor47n/core-keeper-health-keeper
+
+Créditos: a posição das barras, os ajustes por criatura e as regras de barra escondida e de criatura sem dano vêm do Enemy Health Bars, de moorowl (licença MIT).
+
+[h2]Compatibilidade[/h2]
+[list]
+[*]Não use junto com outros mods de barra de vida, como o Enemy Health Bars: aparecem duas barras.
+[*]Depois de uma atualização do jogo, confira se o mod já foi atualizado para a nova versão antes de relatar um problema.
+[/list]

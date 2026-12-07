@@ -1,4 +1,4 @@
-# Health Keeper (protótipo 0.12)
+# Health Keeper 1.0
 
 Barras de vida acima das criaturas e de outros jogadores, para Core Keeper 1.3.1. Só cliente: cada jogador que quiser ver as barras instala o mod.
 
@@ -31,7 +31,7 @@ Alternativa ao Enemy Health Bars (moorowl). Histórico em `CHANGELOG.md`, licen�
 1. `dotnet build tools/Check.csproj` (checa se compila contra as DLLs do jogo).
 2. Copie `mod/` para `CoreKeeper_Data\StreamingAssets\Mods\HealthKeeper` e abra o jogo.
 3. Bata em um inimigo: a barra deve ficar presa acima dele enquanto ele anda e sumir quando ele morrer.
-4. No `Player.log` devem aparecer `[HealthKeeper] Loaded v0.12` e as linhas `[HealthKeeper] status (...)` a cada 5 segundos.
+4. No `Player.log` devem aparecer `[HealthKeeper] Loaded v1.0` e, com `debugLogging` ligado, as linhas `[HealthKeeper] status (...)` a cada 5 segundos.
 
 ## Configuração
 Um arquivo por opção em `mods/HealthKeeper/`, na pasta de saves do Core Keeper: `cfg-<opção>.json`. Mude o `"value"`; os arquivos são relidos a cada 5 segundos.
@@ -41,7 +41,7 @@ Um arquivo só (`cfg-settings.json`, com todos os campos dentro de `"value"`) n�
 
 Barra dos outros jogadores: o mod é só cliente, então cada jogador que tem o mod vê a barra dos outros (o host vê a do parceiro e vice-versa); a própria barra nunca aparece. Para desligar, `otherPlayers` = `false`.
 
-Antes de publicar: mudar o padrão de `debugLogging` para `false`.
+Publicação (Steam e mod.io): `publishing/GUIA-PUBLICACAO.md`.
 
 ## Créditos e licença de terceiros
 Os deslocamentos da barra (`OffsetDisplayOver`/`OffsetDisplayBehind`), a tabela de ajustes por criatura e as regras de "escondido"/"imune" vêm do Enemy Health Bars de moorowl (https://github.com/moorowl/HealthBars), licença MIT. Ao publicar, incluir o aviso de copyright e a licença MIT dele junto com o mod e citar o crédito na descrição.
